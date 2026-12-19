@@ -1,0 +1,25 @@
+{"question": "How long is a password reset link valid?", "doc_id": "account-security", "answer_contains": "30 minutes"}
+{"question": "Can I use SMS codes for 2FA?", "doc_id": "account-security", "answer_contains": "SMS"}
+{"question": "My account got locked after too many wrong passwords, what now?", "doc_id": "account-security", "answer_contains": "locked"}
+{"question": "Which identity providers work with SAML SSO?", "doc_id": "account-security", "answer_contains": "Okta"}
+{"question": "How much does the Business plan cost?", "doc_id": "billing", "answer_contains": "$24"}
+{"question": "Is there a discount for paying yearly?", "doc_id": "billing", "answer_contains": "20%"}
+{"question": "Can I get my money back on an annual subscription?", "doc_id": "billing", "answer_contains": "60 days"}
+{"question": "What happens if my card is declined?", "doc_id": "billing", "answer_contains": "read-only"}
+{"question": "Do invoices include GST for India?", "doc_id": "billing", "answer_contains": "GST"}
+{"question": "How do I rotate an API key safely?", "doc_id": "api-and-integrations", "answer_contains": "revoke"}
+{"question": "What is the API request limit per minute?", "doc_id": "api-and-integrations", "answer_contains": "600"}
+{"question": "How are webhook payloads verified?", "doc_id": "api-and-integrations", "answer_contains": "HMAC"}
+{"question": "Does Nimbus work with Slack?", "doc_id": "api-and-integrations", "answer_contains": "Slack"}
+{"question": "What is the biggest file I can upload?", "doc_id": "storage-and-files", "answer_contains": "5 GB"}
+{"question": "How far back can I restore an older version of a document on Business?", "doc_id": "storage-and-files", "answer_contains": "180 days"}
+{"question": "I deleted a file by mistake, can I get it back?", "doc_id": "storage-and-files", "answer_contains": "30 days"}
+{"question": "Can my data be stored in India?", "doc_id": "storage-and-files", "answer_contains": "Mumbai"}
+{"question": "What can an Admin do compared to a Member?", "doc_id": "team-management", "answer_contains": "Admins"}
+{"question": "When do invitations expire?", "doc_id": "team-management", "answer_contains": "7 days"}
+{"question": "What happens to files when someone leaves the team?", "doc_id": "team-management", "answer_contains": "transferred"}
+{"question": "Can external contractors access only one folder?", "doc_id": "team-management", "answer_contains": "Guests"}
+{"question": "The desktop client is not syncing anymore", "doc_id": "troubleshooting", "answer_contains": "Pausing"}
+{"question": "Which operating systems does the desktop app support?", "doc_id": "troubleshooting", "answer_contains": "Windows"}
+{"question": "Uploads are really slow on the office network", "doc_id": "troubleshooting", "answer_contains": "VPN"}
+{"question": "How fast does support respond on the Team plan?", "doc_id": "troubleshooting", "answer_contains": "4-hour"}
